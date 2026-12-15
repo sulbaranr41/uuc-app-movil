@@ -33,34 +33,7 @@
   <iframe
     title="Área de Miembros"
     src="https://script.google.com/macros/s/AKfycbxGCa2tZXCRgjF9qZj1qHs4NfEX_C6gxpfcfFicDW8Wm60LodpBO_AraabMwWuLOQSTqg/exec?area=miembros">
-  </iframe>
-
-  <!-- Diagnóstico temporal del ancho de pantalla -->
-  <div
-    id="uuc-diagnostico"
-    style="position:fixed;bottom:8px;left:8px;z-index:9999;background:#102b58;color:white;padding:8px 12px;border-radius:8px;font:12px system-ui">
-  </div>
-
-  <script>
-    (function () {
-      'use strict';
-
-      function medir() {
-        const marco = document.querySelector('iframe');
-        const ancho = Math.round(window.innerWidth);
-        const anchoMarco = marco
-          ? Math.round(marco.getBoundingClientRect().width)
-          : 0;
-
-        document.getElementById('uuc-diagnostico').textContent =
-          'Pantalla: ' + ancho + 'px · Contenedor: ' +
-          anchoMarco + 'px';
-      }
-
-      window.addEventListener('load', medir);
-      window.addEventListener('resize', medir);
-    })();
-  </script>
+  </iframe> 
 </body>
 </html>
 
